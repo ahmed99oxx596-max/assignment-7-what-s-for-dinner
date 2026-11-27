@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner?</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+   
+</head>
+
+<body>
+
+   
+
+
+
+<header class="app-header">
+    <nav class="header-container">
+
+        <!-- Logo -->
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+
+            <div class="brand-info">
+                <h2>What's For Dinner</h2>
+                <p>Your daily meal inspiration</p>
+            </div>
+        </div>
+
+        <!-- Actions Box -->
+        <div class="navbar-actions">
+
+            <button class="nav-action" title="Saved Recipes">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+
+            <button class="nav-action" title="History">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </button>
+
+            <button class="nav-action" title="Settings">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+
+            <div class="profile-image">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100"
+                     alt="Profile">
+            </div>
+
+        </div>
+
+    </nav>
+</header>
+</header>
+
+
+
+    <main class="container">
+
+        <section class="recipe-card">
+
+            <div class="recipe-image">
+                <img id="recipeImage" src="" alt="Recipe Image">
+
+                <div class="image-label">
+                    <span>★</span>
+                    <span id="rating">4.8</span>
+                    <span id="reviews">(234 reviews)</span>
+                </div>
+            </div>
+
+            <div class="recipe-content">
+
+                <div class="recipe-meta">
+                    <div class="meta-item">
+                        <span class="meta-icon">◷</span>
+                        <div>
+                            <small>Prep Time</small>
+                            <strong id="prepTime">15 min</strong>
+                        </div>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-icon">♨</span>
+                        <div>
+                            <small>Cook Time</small>
+                            <strong id="cookTime">20 min</strong>
+                        </div>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-icon">♙</span>
+                        <div>
+                            <small>Servings</small>
+                            <strong id="servings">4 people</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-heading">
+                    <div class="recipe-category">
+                        <span id="difficulty">Easy</span>
+                        <span id="cuisine">Italian</span>
+                    </div>
+
+                    <h1 id="recipeName">Creamy Spaghetti Carbonara</h1>
+
+                    <p id="description">
+                        A classic Italian pasta dish with eggs, cheese, and pancetta.
+                    </p>
+                </div>
+
+                <div class="warning-message" id="warningMessage">
+                    <span>⚠</span>
+                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="ingredients">Ingredients</button>
+                    <button class="tab" data-tab="instructions">Instructions</button>
+                    <button class="tab" data-tab="nutrition">Nutrition</button>
+                    <button class="tab" data-tab="tips">Chef's Tips</button>
+                </div>
+
+                <div class="tab-content" id="tabContent">
+                </div>
+
+                <button class="random-btn" id="randomBtn">
+                    <span>✦</span> Try Another Recipe
+                </button>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for food lovers</p>
+            <small>What's For Dinner? © 2026</small>
+        </footer>
+
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
